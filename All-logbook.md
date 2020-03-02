@@ -1,5 +1,5 @@
 # Logbook
-* [[Logbook 01 - 2 mar week 10]]
+* [[Logbook 01 - 2 march week 10]]
 
 
 # Supervisor meetings
