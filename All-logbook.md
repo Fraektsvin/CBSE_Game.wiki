@@ -3,4 +3,4 @@
 
 
 # Supervisor meetings
-* [[Supervisor meeting 1 -  2 mar. week 10]]
+* [[Supervisor meeting 1 -  2 march week 10]]
