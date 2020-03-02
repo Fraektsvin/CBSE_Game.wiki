@@ -6,7 +6,7 @@
 
 **Preparation**
 
-**Agenda:** introduction of group members and idea brainstorming. 
+**Agenda:**
 
 **Present** Oscar, Nida, Naimo, Frederik, Antonio, Nadin
 
