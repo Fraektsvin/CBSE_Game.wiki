@@ -1,6 +1,15 @@
-# Logbook
-* [[Logbook 01 - 2 march week 10]]
+**2 march - Project work**
 
+**Place:** SDU project room Ø20-506-2
 
-# Supervisor meetings
-* [[Supervisor meeting 1 - 10 march week 10]]
+**Time:** 12:00 - 13:00
+
+**Preparation**
+
+**Agenda:** introduction of group members and idea brainstorming. 
+
+**Present** Oscar, Nida, Naimo, Frederik, Antonio, Nadin
+
+**Summary:** 
+
+**To next time:**
