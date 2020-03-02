@@ -1,4 +1,4 @@
-**2 mar - Project work**
+**2 march - Project work**
 
 **Place:** SDU project room Ø20-506-2
 
