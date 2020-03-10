@@ -1,4 +1,4 @@
-## Welcome to the CBSE_Game wiki!
+## Hello, world! Welcome to group 12's log!
 
-### you can see our logbook for both the supervisor meetings and group meetings here. 
-* [[All logbook]]
+Meeting - regular group meeting
+S. Meeting - supervisor meeting
